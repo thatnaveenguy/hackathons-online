@@ -3,7 +3,7 @@
 A live radar of **online, globally-open AI competitions, agent challenges and hackathons** —
 upcoming, in progress, or ended within the last 7 days.
 
-🔗 **Live site:** https://nobodyme.github.io/hackathons-online/
+🔗 **Live site:** https://thatnaveenguy.github.io/hackathons-online/
 
 ## How it works
 
