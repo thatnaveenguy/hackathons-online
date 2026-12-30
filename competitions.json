@@ -605,6 +605,29 @@
    ]
   },
   {
+   "id": "codabench-gradientcycling-spring-classics-2027",
+   "name": "GradientCycling Inaugural Spring Classics Prediction Competition",
+   "platform": "Codabench",
+   "url": "https://www.codabench.org/competitions/19050/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-12-24",
+   "end": "2027-04-25",
+   "reg": null,
+   "prize": null,
+   "prize_kind": "unknown",
+   "prize_note": "No cash prize published",
+   "summary": "Predict the top 10 of the 2027 men's Spring Classics across 15 races, scored with linear NDCG@10.",
+   "conf": "confirmed",
+   "eligibility": "Open globally; free Codabench account required",
+   "audience": "all",
+   "tags": [
+    "sports",
+    "forecasting"
+   ]
+  },
+  {
    "id": "icdar-2027-esg-mlqa-track1-disclosure-qa",
    "name": "ICDAR 2027 ESG-MLQA Track 1: Disclosure QA",
    "platform": "Codabench",
@@ -767,6 +790,30 @@
    "tags": [
     "open-ended",
     "beginner"
+   ]
+  },
+  {
+   "id": "icassp2027-converge-challenge",
+   "name": "CONVERGE Challenge 2027 (ICASSP 2027 SP Grand Challenge GC-2)",
+   "platform": "ICASSP 2027 / IEEE SPS",
+   "url": "https://converge-challenge.github.io/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-12-20",
+   "end": "2027-01-14",
+   "reg": "2027-01-10",
+   "prize": 5000,
+   "prize_kind": "cash",
+   "prize_note": "USD 5,000 pool funded by the IEEE SPS Challenge Program; allocation to be announced",
+   "summary": "Multimodal 6G challenge: predict mmWave link blockage 500 ms ahead and the serving beam 480 ms ahead from camera plus 28 GHz radio data.",
+   "conf": "confirmed",
+   "eligibility": "Free and open globally to individuals and teams up to 6; organizers and their students excluded",
+   "audience": "all",
+   "tags": [
+    "wireless",
+    "multimodal",
+    "6g"
    ]
   },
   {
@@ -5246,6 +5293,29 @@
    ]
   },
   {
+   "id": "codabench-for-wood-competition",
+   "name": "FOR-wood Competition",
+   "platform": "Codabench",
+   "url": "https://www.codabench.org/competitions/18295/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-09-28",
+   "end": "2027-01-31",
+   "reg": null,
+   "prize": null,
+   "prize_kind": "unknown",
+   "prize_note": "No cash prize published",
+   "summary": "Sensor- and platform-agnostic detection of whorls and stem-profile estimation from tree point clouds.",
+   "conf": "confirmed",
+   "eligibility": "Open globally; free Codabench account required",
+   "audience": "all",
+   "tags": [
+    "point-cloud",
+    "forestry"
+   ]
+  },
+  {
    "id": "keauhackthis-2027",
    "name": "KeanUHackThis 2027",
    "platform": "Devpost",
@@ -5385,6 +5455,29 @@
    "tags": [
     "solo-build",
     "europe"
+   ]
+  },
+  {
+   "id": "gc-topbrain-2026",
+   "name": "TopBrain Segmentation Challenge Version 2",
+   "platform": "Grand Challenge",
+   "url": "https://topbrain2026.grand-challenge.org/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-09-20",
+   "end": "2026-12-31",
+   "reg": null,
+   "prize": null,
+   "prize_kind": "unknown",
+   "prize_note": "No cash prize published; academic challenge",
+   "summary": "Segment 56 brain vessels and detect stenosis in both CTA and MRA scans.",
+   "conf": "confirmed",
+   "eligibility": "Open globally; Grand Challenge account and data-use agreement required",
+   "audience": "all",
+   "tags": [
+    "medical-imaging",
+    "segmentation"
    ]
   },
   {
@@ -5883,6 +5976,28 @@
    ]
   },
   {
+   "id": "gc-prisma24",
+   "name": "PRISMA Challenge",
+   "platform": "Grand Challenge",
+   "url": "https://prisma24.grand-challenge.org/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-07-30",
+   "end": "2027-01-04",
+   "reg": null,
+   "prize": null,
+   "prize_kind": "unknown",
+   "prize_note": "No cash prize published; academic challenge",
+   "summary": "Grand Challenge benchmark on prostate imaging analysis with a public leaderboard.",
+   "conf": "confirmed",
+   "eligibility": "Open globally; Grand Challenge account and data-use agreement required",
+   "audience": "all",
+   "tags": [
+    "medical-imaging"
+   ]
+  },
+  {
    "id": "health-hacks-medx",
    "name": "Health Hacks",
    "platform": "Devpost",
@@ -6279,6 +6394,53 @@
    "tags": [
     "medical-imaging",
     "segmentation"
+   ]
+  },
+  {
+   "id": "gc-isles-24",
+   "name": "Ischemic Stroke Lesion Segmentation Challenge 2024 (ISLES-24)",
+   "platform": "Grand Challenge",
+   "url": "https://isles-24.grand-challenge.org/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-03-30",
+   "end": "2026-12-31",
+   "reg": null,
+   "prize": null,
+   "prize_kind": "unknown",
+   "prize_note": "No cash prize published; academic challenge",
+   "summary": "Segment ischemic stroke lesions in multimodal acute stroke imaging.",
+   "conf": "confirmed",
+   "eligibility": "Open globally; Grand Challenge account and data-use agreement required",
+   "audience": "all",
+   "tags": [
+    "medical-imaging",
+    "segmentation"
+   ]
+  },
+  {
+   "id": "codabench-ltedi-naacl2027-misogynistic-meme",
+   "name": "Retrieval-Augmented Cross-Cultural Misogynistic Meme Detection - LT-EDI @ NAACL 2027",
+   "platform": "Codabench",
+   "url": "https://www.codabench.org/competitions/18593/",
+   "type": "benchmark",
+   "format": "online",
+   "location": "Global / Online",
+   "start": "2026-02-27",
+   "end": "2027-01-20",
+   "reg": null,
+   "prize": null,
+   "prize_kind": "unknown",
+   "prize_note": "No cash prize published",
+   "summary": "Detect misogynistic memes across cultures using retrieval-augmented multimodal models.",
+   "conf": "confirmed",
+   "eligibility": "Open globally; free Codabench account required",
+   "audience": "all",
+   "tags": [
+    "multimodal",
+    "nlp",
+    "safety"
    ]
   },
   {
